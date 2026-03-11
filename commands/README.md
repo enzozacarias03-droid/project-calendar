@@ -17,4 +17,5 @@ git config --global init.defaultBranch main
 git init
 git add.
 git commit -m 'Message'
+git remote add origin https://github.com/enzozacarias03-droid/project-calendar.git
 ```
