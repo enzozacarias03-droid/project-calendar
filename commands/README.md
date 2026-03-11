@@ -5,6 +5,7 @@ python -m venv venv
 venv\Scripts\activate.bat
 pip install django
 django-admin startproject project .
+python manage.py startapp contact
 ```
 
 Configurar o git
@@ -17,5 +18,4 @@ git config --global init.defaultBranch main
 git init
 git add.
 git commit -m 'Message'
-git remote add origin https://github.com/enzozacarias03-droid/project-calendar.git
-```
+git remote add origin URL_DO_GIT
